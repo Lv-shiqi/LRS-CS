@@ -1,0 +1,5 @@
+/data/
+/outputs/
+*.asv
+*.m~
+/validation/*.log
